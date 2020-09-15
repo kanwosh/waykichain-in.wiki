@@ -56,7 +56,7 @@ root@0e7612ac5bc5:/tmp/wasm# coind genunsignedtxraw submitwasmcontractcalltx '{"
 Arguments:  
 `str`:  (string, required) 哈希数据。不超过65K。生成的签名raw  
 
-`signer_address `: (string, required) 签名者的地址  
+`signer_address `: (array, required) 签名者的地址  
 ```
 [
   "address"  (string) WICC address
@@ -97,7 +97,7 @@ root@8b8db19c4e32:/opt/wicc# coind signtxraw "640190fa18020001045749434383e1ac00
 Arguments:  
 `rawtx`            (string, required),  调用合约的签名  
 
-`signatures`:      (string, required), 选填  
+`signatures`:      (array, optional), 签名信息的json数组:
 ``` 
 [
   {
