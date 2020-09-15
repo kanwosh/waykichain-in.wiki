@@ -15,7 +15,7 @@ Arguments:
 
 `sender`                (string, required),  在这个钱包中发起合约的address 
  
-`fee`:                      (string, required), 手续费用  
+`fee`:                      (string, required), 总的手续费用  
 
 `height`:               (string, required),  最新的块高度（250个块高度的容错）  
 
